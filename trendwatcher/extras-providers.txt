@@ -1,0 +1,10 @@
+# Optional data providers (uncomment what you use)
+# TradingView technicals (unofficial; scraping) — use with care
+# tradingview_ta>=3.3
+
+# TradingView price history & (some) live via community forks — use with care
+# Install from a maintained fork, e.g.:
+# git+https://github.com/rongardF/tvdatafeed.git
+
+# moomoo OpenAPI (requires OpenD gateway running)
+# moomoo-api

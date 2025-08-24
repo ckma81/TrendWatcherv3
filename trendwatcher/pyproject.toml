@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trendwatcher"
+version = "0.1.0"
+description = "Real-time trading assistant with indicators and AI strategies (Streamlit)"
+requires-python = ">=3.12,<3.14"
+readme = "README.md"
+authors = [{name="You"}]
+dependencies = [
+  "streamlit>=1.36",
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "plotly>=5.22",
+  "pandas-ta>=0.3.14b",
+  "yfinance>=0.2.52",
+  "scikit-learn>=1.5.1",
+  "TA-Lib>=0.6.5"
+]
+
+[tool.setuptools.packages.find]
+where = ["app"]

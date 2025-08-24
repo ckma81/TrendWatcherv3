@@ -1,0 +1,10 @@
+# Core runtime (tested on Python 3.12/3.13 as of Aug 2025)
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+pandas-ta>=0.3.14b
+yfinance>=0.2.52
+scikit-learn>=1.5.1
+TA-Lib>=0.6.5
+tradingview-ta=3.3.0
